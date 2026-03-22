@@ -10,3 +10,10 @@ function getComputerChoice() {
 }
 
 console.log(getComputerChoice());
+
+function getHumanChoice() {
+  let sign = prompt("Rock Paper Scissors?")
+  return sign
+}
+
+console.log(getHumanChoice());
